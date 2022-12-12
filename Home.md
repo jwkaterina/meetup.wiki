@@ -1,2 +1,2 @@
 ## Welcome to the meetup wiki!
-Meetup is a handy tool that allows a group of people to schedule a meeting. It's goal is simplicity and ad-hoc over generic functionality. General purpose calendars are overloaded with features that this simple task does not really need. It targets general audience including people who use mobile at the very basic level.
+Meetup is a handy tool that allows a group of people to schedule a meeting. It's goal is simplicity and ad-hoc over generic functionality. General purpose calendars are overloaded with features that this simple task does not really need. It targets general audience including people who use mobile at a very basic level.
